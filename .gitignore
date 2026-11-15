@@ -1,0 +1,19 @@
+# Node dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Large zip archives or cPanel backups
+*.zip
+*.tar.gz
+*.rar
+
+# Environment files and logs
+.env
+.env.local
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db

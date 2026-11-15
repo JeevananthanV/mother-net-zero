@@ -1,0 +1,2 @@
+"use strict";(self.webpackChunkmother=self.webpackChunkmother||[]).push([[72],{7072:(e,t,s)=>{s.r(t),s.d(t,{default:()=>o});s(5043);var n=s(579);const o=()=>(0,n.jsx)("div",{className:"text-center text-[2rem] py-6 md:py-32 font-bold",children:"Coming Soon....."})}}]);
+//# sourceMappingURL=72.440abc63.chunk.js.map

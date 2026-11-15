@@ -1,0 +1,22 @@
+{
+  "name": "mother-net-zero",
+  "version": "1.0.0",
+  "description": "Mother Net Zero — Environmental Sustainability, Climate Action, Biochar, Clean Water & Ecological Restoration Platform",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "mother-net-zero",
+    "sustainability",
+    "climate-action",
+    "biochar",
+    "clean-water",
+    "lake-restoration",
+    "react",
+    "spa"
+  ],
+  "author": "Jeevananthan V <jeevananthanjeeva170902@gmail.com>",
+  "license": "MIT"
+}
